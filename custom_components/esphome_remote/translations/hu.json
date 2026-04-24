@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ESPHome Remote Manager",
+        "description": "ESPHome Remote Manager kapcsolat beállítása.",
+        "data": {
+          "host": "Manager URL",
+          "scan_interval": "Lekérdezési időköz (másodperc)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nem sikerült csatlakozni az ESPHome Remote Managerhez",
+      "invalid_url": "Érvénytelen URL formátum"
+    },
+    "abort": {
+      "already_configured": "Az ESPHome Remote Manager már konfigurálva van"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Állapot"
+      },
+      "version": {
+        "name": "Firmver"
+      },
+      "latest_version": {
+        "name": "Legújabb verzió"
+      }
+    },
+    "update": {
+      "firmware": {
+        "name": "Firmware"
+      }
+    },
+    "button": {
+      "compile": {
+        "name": "Fordítás"
+      },
+      "restart": {
+        "name": "Újraindítás"
+      }
+    }
+  }
+}

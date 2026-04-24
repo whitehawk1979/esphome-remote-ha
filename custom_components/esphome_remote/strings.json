@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ESPHome Remote Manager",
+        "description": "Set up your ESPHome Remote Manager connection.",
+        "data": {
+          "host": "Manager URL",
+          "scan_interval": "Polling interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to ESPHome Remote Manager",
+      "invalid_url": "Invalid URL format"
+    },
+    "abort": {
+      "already_configured": "ESPHome Remote Manager is already configured"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status"
+      },
+      "version": {
+        "name": "Firmware Version"
+      },
+      "latest_version": {
+        "name": "Latest Version"
+      }
+    },
+    "update": {
+      "firmware": {
+        "name": "Firmware"
+      }
+    },
+    "button": {
+      "compile": {
+        "name": "Compile"
+      },
+      "restart": {
+        "name": "Restart"
+      }
+    }
+  }
+}

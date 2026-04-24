@@ -1,0 +1,12 @@
+{
+  "domain": "esphome_remote",
+  "name": "ESPHome Remote Manager",
+  "codeowners": ["@whitehawk1979"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/whitehawk1979/esphome-remote-ha",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/whitehawk1979/esphome-remote-ha/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
